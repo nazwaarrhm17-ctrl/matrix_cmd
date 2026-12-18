@@ -1,7 +1,7 @@
 [app]
-title = Analisis Matriks Farsya
-package.name = analisismatriksfarsya
-package.domain = org.matriksfarsya
+title = Analisis Matriks Nazwa
+package.name = analisismatriksnazwa
+package.domain = org.matriksnazwa
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
